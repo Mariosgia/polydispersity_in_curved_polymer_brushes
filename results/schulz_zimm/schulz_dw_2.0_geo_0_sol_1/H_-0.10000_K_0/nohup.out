@@ -1,0 +1,45 @@
+Schulz zimm norm is 0.999999
+ N min 0 N max 13.815
+Conv. 3.07425 iter 100 H -0.1 K 0 Perc. 2.07238 sig 0.340283 Energy 0.121837 U1 0 U2 0
+Conv. 0.465462 iter 200 H -0.1 K 0 Perc. 0.800529 sig 0.340201 Energy 0.123367 U1 0 U2 0
+Conv. 0.0705026 iter 300 H -0.1 K 0 Perc. 0.307118 sig 0.34017 Energy 0.123959 U1 0 U2 0
+Conv. 0.0106809 iter 400 H -0.1 K 0 Perc. 0.115541 sig 0.340157 Energy 0.124189 U1 0 U2 0
+Conv. 0.00161825 iter 500 H -0.1 K 0 Perc. 0.0411319 sig 0.340153 Energy 0.124278 U1 0 U2 0
+Conv. 0.000245195 iter 600 H -0.1 K 0 Perc. 0.012227 sig 0.340151 Energy 0.124313 U1 0 U2 0
+Conv. 3.71528e-05 iter 700 H -0.1 K 0 Perc. 0.000997781 sig 0.34015 Energy 0.124326 U1 0 U2 0
+Conv. 5.62968e-06 iter 800 H -0.1 K 0 Perc. 0.00336482 sig 0.34015 Energy 0.124331 U1 0 U2 0
+Convergence factor: 9.92074e-07
+Number of iterations: 892
+MONOMERS calculated: 0.340167
+Monomers expected: 0.34015
+Percentage Difference: 0.00497515
+Schulz zimm norm is 0.999999
+ N min 0 N max 13.815
+Conv. 3.07425 iter 100 H -0.1 K 0 Perc. 2.07238 sig 0.340283 Energy 0.121837 U1 0 U2 0
+Conv. 0.465462 iter 200 H -0.1 K 0 Perc. 0.800529 sig 0.340201 Energy 0.123367 U1 0 U2 0
+Conv. 0.0705026 iter 300 H -0.1 K 0 Perc. 0.307118 sig 0.34017 Energy 0.123959 U1 0 U2 0
+Conv. 0.0106809 iter 400 H -0.1 K 0 Perc. 0.115541 sig 0.340157 Energy 0.124189 U1 0 U2 0
+Conv. 0.00161825 iter 500 H -0.1 K 0 Perc. 0.0411319 sig 0.340153 Energy 0.124278 U1 0 U2 0
+Conv. 0.000245195 iter 600 H -0.1 K 0 Perc. 0.012227 sig 0.340151 Energy 0.124313 U1 0 U2 0
+Conv. 3.71528e-05 iter 700 H -0.1 K 0 Perc. 0.000997781 sig 0.34015 Energy 0.124326 U1 0 U2 0
+Conv. 5.62968e-06 iter 800 H -0.1 K 0 Perc. 0.00336482 sig 0.34015 Energy 0.124331 U1 0 U2 0
+Convergence factor: 9.92074e-07
+Number of iterations: 892
+MONOMERS calculated: 0.340167
+Monomers expected: 0.34015
+Percentage Difference: 0.00497515
+Schulz zimm norm is 0.999999
+ N min 0 N max 13.815
+Conv. 3.07425 iter 100 H -0.1 K 0 Perc. 2.07238 sig 0.340283 Energy 0.121837 U1 0 U2 0
+Conv. 0.465462 iter 200 H -0.1 K 0 Perc. 0.800529 sig 0.340201 Energy 0.123367 U1 0 U2 0
+Conv. 0.0705026 iter 300 H -0.1 K 0 Perc. 0.307118 sig 0.34017 Energy 0.123959 U1 0 U2 0
+Conv. 0.0106809 iter 400 H -0.1 K 0 Perc. 0.115541 sig 0.340157 Energy 0.124189 U1 0 U2 0
+Conv. 0.00161825 iter 500 H -0.1 K 0 Perc. 0.0411319 sig 0.340153 Energy 0.124278 U1 0 U2 0
+Conv. 0.000245195 iter 600 H -0.1 K 0 Perc. 0.012227 sig 0.340151 Energy 0.124313 U1 0 U2 0
+Conv. 3.71528e-05 iter 700 H -0.1 K 0 Perc. 0.000997781 sig 0.34015 Energy 0.124326 U1 0 U2 0
+Conv. 5.62968e-06 iter 800 H -0.1 K 0 Perc. 0.00336482 sig 0.34015 Energy 0.124331 U1 0 U2 0
+Convergence factor: 9.92074e-07
+Number of iterations: 892
+MONOMERS calculated: 0.340167
+Monomers expected: 0.34015
+Percentage Difference: 0.00497515

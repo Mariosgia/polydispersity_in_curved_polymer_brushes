@@ -1,0 +1,32 @@
+Schulz zimm norm is 0.999999
+ N min 0 N max 13.815
+Conv. 8.84204 iter 100 H -0.15 K 0 Perc. 3.24104 sig 0.336998 Energy 0.120234 U1 0 U2 0
+Conv. 1.47359 iter 200 H -0.15 K 0 Perc. 1.30111 sig 0.336799 Energy 0.122534 U1 0 U2 0
+Conv. 0.245903 iter 300 H -0.15 K 0 Perc. 0.521177 sig 0.33672 Energy 0.123454 U1 0 U2 0
+Conv. 0.0410391 iter 400 H -0.15 K 0 Perc. 0.206849 sig 0.336688 Energy 0.123822 U1 0 U2 0
+Conv. 0.00684645 iter 500 H -0.15 K 0 Perc. 0.0800355 sig 0.336675 Energy 0.12397 U1 0 U2 0
+Conv. 0.00114152 iter 600 H -0.15 K 0 Perc. 0.0288487 sig 0.33667 Energy 0.12403 U1 0 U2 0
+Conv. 0.000190209 iter 700 H -0.15 K 0 Perc. 0.00818273 sig 0.336668 Energy 0.124054 U1 0 U2 0
+Conv. 3.16738e-05 iter 800 H -0.15 K 0 Perc. 0.000162108 sig 0.336667 Energy 0.124063 U1 0 U2 0
+Conv. 5.27101e-06 iter 900 H -0.15 K 0 Perc. 0.00353206 sig 0.336667 Energy 0.124067 U1 0 U2 0
+Convergence factor: 9.93943e-07
+Number of iterations: 993
+MONOMERS calculated: 0.336683
+Monomers expected: 0.336667
+Percentage Difference: 0.00483267
+Schulz zimm norm is 0.999999
+ N min 0 N max 13.815
+Conv. 8.84204 iter 100 H -0.15 K 0 Perc. 3.24104 sig 0.336998 Energy 0.120234 U1 0 U2 0
+Conv. 1.47359 iter 200 H -0.15 K 0 Perc. 1.30111 sig 0.336799 Energy 0.122534 U1 0 U2 0
+Conv. 0.245903 iter 300 H -0.15 K 0 Perc. 0.521177 sig 0.33672 Energy 0.123454 U1 0 U2 0
+Conv. 0.0410391 iter 400 H -0.15 K 0 Perc. 0.206849 sig 0.336688 Energy 0.123822 U1 0 U2 0
+Conv. 0.00684645 iter 500 H -0.15 K 0 Perc. 0.0800355 sig 0.336675 Energy 0.12397 U1 0 U2 0
+Conv. 0.00114152 iter 600 H -0.15 K 0 Perc. 0.0288487 sig 0.33667 Energy 0.12403 U1 0 U2 0
+Conv. 0.000190209 iter 700 H -0.15 K 0 Perc. 0.00818273 sig 0.336668 Energy 0.124054 U1 0 U2 0
+Conv. 3.16738e-05 iter 800 H -0.15 K 0 Perc. 0.000162108 sig 0.336667 Energy 0.124063 U1 0 U2 0
+Conv. 5.27101e-06 iter 900 H -0.15 K 0 Perc. 0.00353206 sig 0.336667 Energy 0.124067 U1 0 U2 0
+Convergence factor: 9.93943e-07
+Number of iterations: 993
+MONOMERS calculated: 0.336683
+Monomers expected: 0.336667
+Percentage Difference: 0.00483267

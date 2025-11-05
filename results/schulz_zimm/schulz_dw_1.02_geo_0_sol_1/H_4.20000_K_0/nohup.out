@@ -1,0 +1,27 @@
+Schulz zimm norm is 0.999623
+ N min 0.5621 N max 1.5666
+Conv. 17.1176 iter 100 H 4.2 K 0 Perc. 26.4044 sig 0.586992 Energy 0.223521 U1 0 U2 226
+Conv. 4.00941 iter 200 H 4.2 K 0 Perc. 16.5984 sig 0.601026 Energy 0.254513 U1 0 U2 256
+Conv. 1.09073 iter 300 H 4.2 K 0 Perc. 10.0365 sig 0.609115 Energy 0.274663 U1 0 U2 273
+Conv. 0.33181 iter 400 H 4.2 K 0 Perc. 5.88297 sig 0.613787 Energy 0.28718 U1 0 U2 283
+Conv. 0.104738 iter 500 H 4.2 K 0 Perc. 3.36055 sig 0.616467 Energy 0.294686 U1 0 U2 288
+Conv. 0.0335403 iter 600 H 4.2 K 0 Perc. 1.88342 sig 0.61798 Energy 0.29904 U1 0 U2 291
+Conv. 0.0101882 iter 700 H 4.2 K 0 Perc. 1.04738 sig 0.618815 Energy 0.301484 U1 0 U2 292
+Conv. 0.258321 iter 800 H 4.2 K 0 Perc. 4.9563 sig 0.614144 Energy 0.288907 U1 0 U2 267
+Conv. 0.0683571 iter 900 H 4.2 K 0 Perc. 3.63715 sig 0.615925 Energy 0.293421 U1 0 U2 284
+Conv. 0.0318034 iter 1000 H 4.2 K 0 Perc. 2.25321 sig 0.617505 Energy 0.297772 U1 0 U2 289
+Conv. 0.0123956 iter 1100 H 4.2 K 0 Perc. 1.32081 sig 0.618503 Energy 0.300614 U1 0 U2 291
+Conv. 0.00422626 iter 1200 H 4.2 K 0 Perc. 0.760973 sig 0.619079 Energy 0.302287 U1 0 U2 292
+Conv. 0.0014364 iter 1300 H 4.2 K 0 Perc. 0.438629 sig 0.619403 Energy 0.303238 U1 0 U2 293
+Conv. 0.000394425 iter 1400 H 4.2 K 0 Perc. 0.268701 sig 0.619568 Energy 0.303732 U1 0 U2 293
+Conv. 0.000100937 iter 1500 H 4.2 K 0 Perc. 0.183367 sig 0.61965 Energy 0.303976 U1 0 U2 293
+Conv. 0.000140945 iter 1600 H 4.2 K 0 Perc. 0.136262 sig 0.619696 Energy 0.304113 U1 0 U2 294
+Conv. 5.00099e-05 iter 1700 H 4.2 K 0 Perc. 0.0942984 sig 0.61974 Energy 0.30424 U1 0 U2 294
+Conv. 1.6208e-05 iter 1800 H 4.2 K 0 Perc. 0.067474 sig 0.619767 Energy 0.30432 U1 0 U2 294
+Conv. 4.91679e-06 iter 1900 H 4.2 K 0 Perc. 0.0519501 sig 0.619782 Energy 0.304366 U1 0 U2 294
+Conv. 1.4328e-06 iter 2000 H 4.2 K 0 Perc. 0.0434118 sig 0.619791 Energy 0.30439 U1 0 U2 294
+Convergence factor: 9.97126e-07
+Number of iterations: 2029
+MONOMERS calculated: 0.619533
+Monomers expected: 0.619792
+Percentage Difference: -0.0417775

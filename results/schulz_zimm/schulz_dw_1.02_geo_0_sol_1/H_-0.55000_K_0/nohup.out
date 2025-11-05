@@ -1,0 +1,14 @@
+Schulz zimm norm is 0.999623
+ N min 0.5621 N max 1.5666
+Conv. 0.295253 iter 100 H -0.55 K 0 Perc. 1.70226 sig 0.27792 Energy 0.151552 U1 0 U2 0
+Conv. 0.0451248 iter 200 H -0.55 K 0 Perc. 0.667653 sig 0.277164 Energy 0.152682 U1 0 U2 0
+Conv. 0.00690596 iter 300 H -0.55 K 0 Perc. 0.266561 sig 0.276872 Energy 0.153116 U1 0 U2 0
+Conv. 0.00105759 iter 400 H -0.55 K 0 Perc. 0.110888 sig 0.276759 Energy 0.153283 U1 0 U2 0
+Conv. 0.00016202 iter 500 H -0.55 K 0 Perc. 0.0504338 sig 0.276715 Energy 0.153348 U1 0 U2 0
+Conv. 2.48267e-05 iter 600 H -0.55 K 0 Perc. 0.0269489 sig 0.276698 Energy 0.153373 U1 0 U2 0
+Conv. 3.80487e-06 iter 700 H -0.55 K 0 Perc. 0.0178235 sig 0.276692 Energy 0.153382 U1 0 U2 0
+Convergence factor: 9.86002e-07
+Number of iterations: 772
+MONOMERS calculated: 0.276648
+Monomers expected: 0.27669
+Percentage Difference: -0.0149601

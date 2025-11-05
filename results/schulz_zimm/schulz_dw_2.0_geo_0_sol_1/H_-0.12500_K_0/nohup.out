@@ -1,0 +1,32 @@
+Schulz zimm norm is 0.999999
+ N min 0 N max 13.815
+Conv. 5.39147 iter 100 H -0.125 K 0 Perc. 2.64394 sig 0.338655 Energy 0.121049 U1 0 U2 0
+Conv. 0.85262 iter 200 H -0.125 K 0 Perc. 1.04058 sig 0.338523 Energy 0.122964 U1 0 U2 0
+Conv. 0.134933 iter 300 H -0.125 K 0 Perc. 0.407793 sig 0.33847 Energy 0.123717 U1 0 U2 0
+Conv. 0.0213583 iter 400 H -0.125 K 0 Perc. 0.157686 sig 0.33845 Energy 0.124014 U1 0 U2 0
+Conv. 0.00338067 iter 500 H -0.125 K 0 Perc. 0.058771 sig 0.338442 Energy 0.124131 U1 0 U2 0
+Conv. 0.000535042 iter 600 H -0.125 K 0 Perc. 0.0196406 sig 0.338438 Energy 0.124177 U1 0 U2 0
+Conv. 8.46662e-05 iter 700 H -0.125 K 0 Perc. 0.00415853 sig 0.338437 Energy 0.124195 U1 0 U2 0
+Conv. 1.33956e-05 iter 800 H -0.125 K 0 Perc. 0.00196744 sig 0.338437 Energy 0.124203 U1 0 U2 0
+Conv. 2.11904e-06 iter 900 H -0.125 K 0 Perc. 0.00439152 sig 0.338436 Energy 0.124206 U1 0 U2 0
+Convergence factor: 9.94901e-07
+Number of iterations: 941
+MONOMERS calculated: 0.338453
+Monomers expected: 0.338436
+Percentage Difference: 0.00489347
+Schulz zimm norm is 0.999999
+ N min 0 N max 13.815
+Conv. 5.39147 iter 100 H -0.125 K 0 Perc. 2.64394 sig 0.338655 Energy 0.121049 U1 0 U2 0
+Conv. 0.85262 iter 200 H -0.125 K 0 Perc. 1.04058 sig 0.338523 Energy 0.122964 U1 0 U2 0
+Conv. 0.134933 iter 300 H -0.125 K 0 Perc. 0.407793 sig 0.33847 Energy 0.123717 U1 0 U2 0
+Conv. 0.0213583 iter 400 H -0.125 K 0 Perc. 0.157686 sig 0.33845 Energy 0.124014 U1 0 U2 0
+Conv. 0.00338067 iter 500 H -0.125 K 0 Perc. 0.058771 sig 0.338442 Energy 0.124131 U1 0 U2 0
+Conv. 0.000535042 iter 600 H -0.125 K 0 Perc. 0.0196406 sig 0.338438 Energy 0.124177 U1 0 U2 0
+Conv. 8.46662e-05 iter 700 H -0.125 K 0 Perc. 0.00415853 sig 0.338437 Energy 0.124195 U1 0 U2 0
+Conv. 1.33956e-05 iter 800 H -0.125 K 0 Perc. 0.00196744 sig 0.338437 Energy 0.124203 U1 0 U2 0
+Conv. 2.11904e-06 iter 900 H -0.125 K 0 Perc. 0.00439152 sig 0.338436 Energy 0.124206 U1 0 U2 0
+Convergence factor: 9.94901e-07
+Number of iterations: 941
+MONOMERS calculated: 0.338453
+Monomers expected: 0.338436
+Percentage Difference: 0.00489347

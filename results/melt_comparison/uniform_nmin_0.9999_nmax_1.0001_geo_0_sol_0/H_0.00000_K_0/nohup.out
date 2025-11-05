@@ -1,0 +1,12 @@
+ N min 0.9999 N max 1.0001
+Convergence factor: 1.24533e-12
+Number of iterations: 1
+MONOMERS calculated: 0.519798
+Monomers expected: 0.519798
+Percentage Difference: -4.50119e-05
+ N min 0.9999 N max 1.0001
+Convergence factor: 2.47922e-13
+Number of iterations: 1
+MONOMERS calculated: 0.519798
+Monomers expected: 0.519798
+Percentage Difference: -4.90024e-05

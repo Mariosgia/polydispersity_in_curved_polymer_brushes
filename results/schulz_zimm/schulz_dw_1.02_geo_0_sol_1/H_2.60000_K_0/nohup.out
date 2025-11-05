@@ -1,0 +1,25 @@
+Schulz zimm norm is 0.999623
+ N min 0.5621 N max 1.5666
+Conv. 9.50811 iter 100 H 2.6 K 0 Perc. 12.9469 sig 0.551983 Energy 0.259553 U1 0 U2 160
+Conv. 1.88539 iter 200 H 2.6 K 0 Perc. 7.52273 sig 0.559657 Energy 0.278179 U1 0 U2 177
+Conv. 0.42831 iter 300 H 2.6 K 0 Perc. 4.31316 sig 0.563901 Energy 0.289127 U1 0 U2 186
+Conv. 0.111047 iter 400 H 2.6 K 0 Perc. 2.46029 sig 0.566259 Energy 0.295425 U1 0 U2 191
+Conv. 0.0321088 iter 500 H 2.6 K 0 Perc. 1.40818 sig 0.567567 Energy 0.298992 U1 0 U2 194
+Conv. 0.00934108 iter 600 H 2.6 K 0 Perc. 0.81623 sig 0.568293 Energy 0.300995 U1 0 U2 195
+Conv. 0.247045 iter 700 H 2.6 K 0 Perc. 2.41918 sig 0.565916 Energy 0.294977 U1 0 U2 172
+Conv. 0.0353672 iter 800 H 2.6 K 0 Perc. 1.9391 sig 0.566719 Energy 0.296886 U1 0 U2 189
+Conv. 0.015383 iter 900 H 2.6 K 0 Perc. 1.25634 sig 0.567673 Energy 0.299373 U1 0 U2 193
+Conv. 0.00636692 iter 1000 H 2.6 K 0 Perc. 0.778981 sig 0.568305 Energy 0.301066 U1 0 U2 195
+Conv. 0.00248293 iter 1100 H 2.6 K 0 Perc. 0.482627 sig 0.568684 Energy 0.3021 U1 0 U2 196
+Conv. 0.000749431 iter 1200 H 2.6 K 0 Perc. 0.307527 sig 0.568904 Energy 0.302703 U1 0 U2 196
+Conv. 0.000498856 iter 1300 H 2.6 K 0 Perc. 0.210944 sig 0.569022 Energy 0.303033 U1 0 U2 197
+Conv. 0.000163757 iter 1400 H 2.6 K 0 Perc. 0.142836 sig 0.569109 Energy 0.30327 U1 0 U2 197
+Conv. 5.01104e-05 iter 1500 H 2.6 K 0 Perc. 0.103068 sig 0.569158 Energy 0.303406 U1 0 U2 197
+Conv. 1.46018e-05 iter 1600 H 2.6 K 0 Perc. 0.0811042 sig 0.569185 Energy 0.303481 U1 0 U2 197
+Conv. 4.12917e-06 iter 1700 H 2.6 K 0 Perc. 0.0693609 sig 0.569199 Energy 0.303521 U1 0 U2 197
+Conv. 1.14913e-06 iter 1800 H 2.6 K 0 Perc. 0.063199 sig 0.569206 Energy 0.303541 U1 0 U2 197
+Convergence factor: 9.97793e-07
+Number of iterations: 1811
+MONOMERS calculated: 0.56885
+Monomers expected: 0.569207
+Percentage Difference: -0.0627355

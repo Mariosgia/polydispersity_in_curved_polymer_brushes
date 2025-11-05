@@ -1,0 +1,27 @@
+Schulz zimm norm is 0.999623
+ N min 0.5621 N max 1.5666
+Conv. 17.9753 iter 100 H 4.4 K 0 Perc. 27.8697 sig 0.589831 Energy 0.219174 U1 0 U2 232
+Conv. 4.27332 iter 200 H 4.4 K 0 Perc. 17.6741 sig 0.604487 Energy 0.251124 U1 0 U2 263
+Conv. 1.18505 iter 300 H 4.4 K 0 Perc. 10.7613 sig 0.612968 Energy 0.272117 U1 0 U2 281
+Conv. 0.363012 iter 400 H 4.4 K 0 Perc. 6.34147 sig 0.617885 Energy 0.285266 U1 0 U2 291
+Conv. 0.117593 iter 500 H 4.4 K 0 Perc. 3.63495 sig 0.620718 Energy 0.293207 U1 0 U2 297
+Conv. 0.0379129 iter 600 H 4.4 K 0 Perc. 2.0395 sig 0.622324 Energy 0.297841 U1 0 U2 300
+Conv. 0.0115866 iter 700 H 4.4 K 0 Perc. 1.13164 sig 0.623213 Energy 0.300455 U1 0 U2 301
+Conv. 0.387555 iter 800 H 4.4 K 0 Perc. 5.24289 sig 0.618325 Energy 0.287334 U1 0 U2 271
+Conv. 0.0778756 iter 900 H 4.4 K 0 Perc. 4.00038 sig 0.620061 Energy 0.291642 U1 0 U2 292
+Conv. 0.0376856 iter 1000 H 4.4 K 0 Perc. 2.49928 sig 0.621755 Energy 0.296307 U1 0 U2 298
+Conv. 0.0148525 iter 1100 H 4.4 K 0 Perc. 1.46645 sig 0.622843 Energy 0.299413 U1 0 U2 300
+Conv. 0.00511711 iter 1200 H 4.4 K 0 Perc. 0.841103 sig 0.623475 Energy 0.301254 U1 0 U2 301
+Conv. 0.00172941 iter 1300 H 4.4 K 0 Perc. 0.481569 sig 0.623828 Energy 0.302298 U1 0 U2 302
+Conv. 0.000477178 iter 1400 H 4.4 K 0 Perc. 0.290706 sig 0.624011 Energy 0.302844 U1 0 U2 302
+Conv. 0.000122235 iter 1500 H 4.4 K 0 Perc. 0.194814 sig 0.6241 Energy 0.303114 U1 0 U2 302
+Conv. 0.000132682 iter 1600 H 4.4 K 0 Perc. 0.138736 sig 0.624154 Energy 0.303275 U1 0 U2 303
+Conv. 4.60129e-05 iter 1700 H 4.4 K 0 Perc. 0.09432 sig 0.624199 Energy 0.303406 U1 0 U2 303
+Conv. 1.45159e-05 iter 1800 H 4.4 K 0 Perc. 0.0672838 sig 0.624226 Energy 0.303485 U1 0 U2 303
+Conv. 4.30602e-06 iter 1900 H 4.4 K 0 Perc. 0.0520654 sig 0.62424 Energy 0.303529 U1 0 U2 303
+Conv. 1.23215e-06 iter 2000 H 4.4 K 0 Perc. 0.0438435 sig 0.624248 Energy 0.303552 U1 0 U2 303
+Convergence factor: 9.93744e-07
+Number of iterations: 2017
+MONOMERS calculated: 0.623981
+Monomers expected: 0.624249
+Percentage Difference: -0.0428945
